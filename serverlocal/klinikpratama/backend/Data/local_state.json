@@ -1,0 +1,79 @@
+{
+  "OutletId": "klinikpratama",
+  "OutletName": "Klinik Pratama",
+  "CloudOutletType": "Klinik Pratama (Rawat Inap \u0026 Jalan)",
+  "ServiceScope": "RI_RJ",
+  "ActivationCode": "KLN-PRT2-A9",
+  "MasterVersion": 1,
+  "IsOnline": true,
+  "TodayRevenueMillions": 26.5,
+  "Users": [
+    {
+      "Name": "Dr. Hendra Kusuma",
+      "Role": "Dokter",
+      "Outlet": "Klinik Pratama",
+      "Status": "Aktif",
+      "SyncStatus": "Tersinkron"
+    },
+    {
+      "Name": "Rina Putri",
+      "Role": "Pendaftaran",
+      "Outlet": "Klinik Pratama",
+      "Status": "Aktif",
+      "SyncStatus": "Tersinkron"
+    }
+  ],
+  "Patients": [
+    {
+      "RmNumber": "RM-20014",
+      "FullName": "Siti Aminah",
+      "Nik": "3275024508920005",
+      "BpjsNo": "00088192011",
+      "IhsId": "IHS-100029844",
+      "Gender": "P",
+      "Address": "Bekasi"
+    }
+  ],
+  "Encounters": [
+    {
+      "EncounterId": "ENC-P01",
+      "QueueNo": "P-01",
+      "RmNumber": "RM-20014",
+      "PatientName": "Siti Aminah",
+      "PoliName": "Poli Umum",
+      "DoctorName": "Dr. Hendra Kusuma",
+      "PayerType": "BPJS P-Care",
+      "SepNo": "PCARE-9012",
+      "Status": "Menunggu Poli",
+      "VisitTime": "08:25"
+    }
+  ],
+  "SoapNotes": [],
+  "Prescriptions": [
+    {
+      "RxNo": "RX-PRT-01",
+      "PatientLabel": "Siti Aminah (RM-20014)",
+      "DoctorName": "Dr. Hendra Kusuma",
+      "ItemsSummary": "Paracetamol 500mg (10)",
+      "KfaCode": "KFA-93002",
+      "Qty": 10,
+      "Signa": "3x1 Sesudah Makan",
+      "Status": "Menunggu Telaah",
+      "CreatedAt": "08:40"
+    }
+  ],
+  "Invoices": [
+    {
+      "InvoiceNo": "INV-PRT-108",
+      "PatientLabel": "Tn. Wahyu",
+      "ServiceSummary": "Pemeriksaan Poli Umum \u002B Obat",
+      "PayerType": "Umum / Mandiri",
+      "AmountMillions": 0.15,
+      "DisplayAmount": "Rp 150.000",
+      "Status": "Belum Bayar",
+      "PaidAt": "-",
+      "PaymentMethod": "-"
+    }
+  ],
+  "SyncOutbox": []
+}

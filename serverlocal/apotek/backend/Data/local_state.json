@@ -1,0 +1,93 @@
+{
+  "OutletId": "apotek",
+  "OutletName": "Apotek",
+  "ActivationCode": "KLN-APT3-A9",
+  "MasterVersion": 1,
+  "IsOnline": true,
+  "TodaySalesMillions": 21.7,
+  "Users": [
+    {
+      "Name": "Sari Lestari",
+      "Role": "Apoteker",
+      "Outlet": "Apotek",
+      "Status": "Aktif",
+      "SyncStatus": "Tersinkron"
+    },
+    {
+      "Name": "Dina Kasir",
+      "Role": "Kasir",
+      "Outlet": "Apotek",
+      "Status": "Aktif",
+      "SyncStatus": "Tersinkron"
+    }
+  ],
+  "Sales": [
+    {
+      "TrxNo": "POS-APT-501",
+      "Time": "08:40",
+      "Type": "Resep Dokter",
+      "Buyer": "Hendra Wijaya",
+      "Items": "Amoxicillin 500mg (10), Paracetamol 500mg (10)",
+      "Signa": "3x1 sesudah makan",
+      "DisplayTotal": "Rp 125.000",
+      "AmountMillions": 0.125,
+      "Pharmacist": "Sari Lestari, S.Farm., Apt.",
+      "Status": "Lunas"
+    },
+    {
+      "TrxNo": "POS-APT-502",
+      "Time": "08:49",
+      "Type": "Penjualan Bebas (OTC)",
+      "Buyer": "Pelanggan Umum",
+      "Items": "Vitamin C 500mg Strip",
+      "Signa": "1x1 sesudah makan",
+      "DisplayTotal": "Rp 65.000",
+      "AmountMillions": 0.065,
+      "Pharmacist": "Sari Lestari, S.Farm., Apt.",
+      "Status": "Lunas"
+    }
+  ],
+  "NarcoticRegisters": [
+    {
+      "RegId": "NRK-01",
+      "Date": "2026-11-27",
+      "DrugName": "Codeine 10mg Tablet",
+      "PatientName": "Tn. Suryadi",
+      "PatientAddress": "Jl. Margonda No. 12, Depok",
+      "DoctorName": "Dr. Andi Wijaya",
+      "QtyOut": 10,
+      "RemainingStock": 110,
+      "Pharmacist": "Sari Lestari, S.Farm., Apt."
+    }
+  ],
+  "Batches": [
+    {
+      "Code": "KFA-93001",
+      "Name": "Amoxicillin 500mg Kaplet",
+      "BatchNo": "AMX-2511C",
+      "ExpiredDate": "2027-07-19",
+      "Qty": 880,
+      "Rack": "APT-B2",
+      "IsNearExpired": false
+    },
+    {
+      "Code": "KFA-93003",
+      "Name": "Cefixime 100mg Kapsul",
+      "BatchNo": "CFX-2512K",
+      "ExpiredDate": "2027-01-15",
+      "Qty": 140,
+      "Rack": "APT-B1",
+      "IsNearExpired": true
+    },
+    {
+      "Code": "KFA-93009",
+      "Name": "Codeine 10mg Tablet",
+      "BatchNo": "CDN-2504N",
+      "ExpiredDate": "2027-01-18",
+      "Qty": 110,
+      "Rack": "LEMARI-NARKO",
+      "IsNearExpired": true
+    }
+  ],
+  "SyncOutbox": []
+}

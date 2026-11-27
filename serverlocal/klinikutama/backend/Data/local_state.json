@@ -1,0 +1,220 @@
+{
+  "OutletId": "klinikutama",
+  "OutletName": "Klinik Utama",
+  "OutletLabel": "Klinik Utama (Rawat Inap \u0026 Jalan)",
+  "CloudOutletType": "Klinik Utama (Rawat Inap \u0026 Jalan)",
+  "ServiceScope": "RI_RJ",
+  "ActivationCode": "KLN-UTM1-A9",
+  "MasterVersion": 1,
+  "IsOnline": true,
+  "LastSyncAt": "Baru saja",
+  "TodayRevenueMillions": 38.2,
+  "Users": [
+    {
+      "Name": "Dr. Andi Wijaya",
+      "Role": "Dokter",
+      "Outlet": "Klinik Utama",
+      "Status": "Aktif",
+      "SyncStatus": "Tersinkron"
+    },
+    {
+      "Name": "Sari Lestari",
+      "Role": "Apoteker",
+      "Outlet": "Apotek",
+      "Status": "Aktif",
+      "SyncStatus": "Tersinkron"
+    },
+    {
+      "Name": "Budi Santoso",
+      "Role": "Kasir",
+      "Outlet": "Klinik Utama",
+      "Status": "Aktif",
+      "SyncStatus": "Tersinkron"
+    }
+  ],
+  "Patients": [
+    {
+      "RmNumber": "RM-10001",
+      "FullName": "Ahmad Fauzi",
+      "Nik": "3171041205880002",
+      "BpjsNo": "00012988412",
+      "IhsId": "IHS-100029812",
+      "Gender": "L",
+      "Address": "Jakarta Selatan"
+    },
+    {
+      "RmNumber": "RM-10002",
+      "FullName": "Siti Aminah",
+      "Nik": "3275024508920005",
+      "BpjsNo": "00088192011",
+      "IhsId": "IHS-100029844",
+      "Gender": "P",
+      "Address": "Bekasi"
+    }
+  ],
+  "Encounters": [
+    {
+      "EncounterId": "ENC-01",
+      "QueueNo": "A-01",
+      "RmNumber": "RM-10001",
+      "PatientName": "Ahmad Fauzi",
+      "PoliName": "Poli Penyakit Dalam",
+      "DoctorName": "Dr. Andi Wijaya",
+      "PayerType": "BPJS Kesehatan (SEP)",
+      "SepNo": "0112R0011126V000413",
+      "Status": "Menunggu Poli",
+      "VisitTime": "08:30"
+    },
+    {
+      "EncounterId": "ENC-02",
+      "QueueNo": "A-02",
+      "RmNumber": "RM-10002",
+      "PatientName": "Siti Aminah",
+      "PoliName": "Poli Umum",
+      "DoctorName": "Dr. Hendra Kusuma",
+      "PayerType": "Umum / Mandiri",
+      "SepNo": "-",
+      "Status": "Sedang Diperiksa",
+      "VisitTime": "08:42"
+    }
+  ],
+  "SoapNotes": [
+    {
+      "SoapId": 1,
+      "EncounterId": "ENC-00",
+      "PatientLabel": "Ahmad Fauzi (RM-10001)",
+      "Subjective": "Nyeri ulu hati 3 hari",
+      "Objective": "TD 125/80, N 82, S 36.7",
+      "Icd10Code": "K29.7 - Gastritis",
+      "PlanNotes": "Terapi PPI \u0026 diet lambung",
+      "PrescriptionSummary": "Omeprazole 20mg (10)",
+      "FhirStatus": "Terkirim FHIR"
+    }
+  ],
+  "Beds": [
+    {
+      "BedId": "BED-01",
+      "RoomName": "VIP Anggrek",
+      "BedCode": "A-01",
+      "PatientLabel": "Tn. Rahmat",
+      "Diagnosis": "Demam Berdarah (DBD)",
+      "Dpjp": "Dr. Andi Wijaya",
+      "DailyRateMillions": 0.85,
+      "VisiteCount": 2,
+      "Status": "Terisi"
+    },
+    {
+      "BedId": "BED-02",
+      "RoomName": "Kelas 1 Melati",
+      "BedCode": "M-01",
+      "PatientLabel": "-",
+      "Diagnosis": "-",
+      "Dpjp": "-",
+      "DailyRateMillions": 0.50,
+      "VisiteCount": 0,
+      "Status": "Tersedia"
+    },
+    {
+      "BedId": "BED-03",
+      "RoomName": "Kelas 2 Mawar",
+      "BedCode": "W-01",
+      "PatientLabel": "-",
+      "Diagnosis": "-",
+      "Dpjp": "-",
+      "DailyRateMillions": 0.35,
+      "VisiteCount": 0,
+      "Status": "Cleaning"
+    }
+  ],
+  "CpptRecords": [
+    {
+      "CpptId": 1,
+      "PatientLabel": "Tn. Rahmat (RM-09912)",
+      "RoomName": "VIP Anggrek",
+      "Profession": "Dokter",
+      "Note": "Trombosit naik ke 118.000, lanjut infus RL 20 tpm",
+      "VerifiedBy": "Dr. Andi Wijaya",
+      "RecordedAt": "08:15"
+    }
+  ],
+  "IgdCases": [
+    {
+      "CaseId": "IGD-01",
+      "PatientName": "Tn. Bima Sakti",
+      "TriageLevel": "Kuning (Urgent)",
+      "Complaint": "Nyeri dada \u0026 sesak ringan",
+      "Vitals": "TD 145/90, SpO2 96%, N 98",
+      "Disposition": "Observasi IGD",
+      "Time": "08:55"
+    }
+  ],
+  "LabOrders": [
+    {
+      "OrderId": "LAB-01",
+      "PatientLabel": "Tn. Rahmat (VIP Anggrek)",
+      "Modality": "Laboratorium",
+      "ExamName": "Darah Lengkap (Hematologi)",
+      "ResultValue": "Hb 13.4 \u00B7 Trombosit 118.000",
+      "NormalRef": "150.000\u2013450.000",
+      "Status": "Selesai \u0026 Terverifikasi",
+      "OrderedAt": "08:05"
+    }
+  ],
+  "Prescriptions": [
+    {
+      "RxNo": "RX-01",
+      "PatientLabel": "Ahmad Fauzi (RM-10001)",
+      "DoctorName": "Dr. Andi Wijaya",
+      "ItemsSummary": "Omeprazole 20mg (10), Paracetamol 500mg (10)",
+      "KfaCode": "KFA-93004",
+      "Qty": 10,
+      "Signa": "2x1 sebelum makan",
+      "Status": "Menunggu Telaah",
+      "CreatedAt": "08:45"
+    }
+  ],
+  "Invoices": [
+    {
+      "InvoiceNo": "INV-01",
+      "PatientLabel": "Ahmad Fauzi (RM-10001)",
+      "ServiceSummary": "Konsultasi Poli Dalam \u002B Obat",
+      "PayerType": "BPJS Kesehatan",
+      "AmountMillions": 0.25,
+      "DisplayAmount": "Rp 250.000",
+      "Status": "Belum Bayar",
+      "PaidAt": "-",
+      "PaymentMethod": "-"
+    }
+  ],
+  "Inventory": [
+    {
+      "Code": "KFA-93001",
+      "Name": "Amoxicillin 500mg Kaplet",
+      "Category": "Antibiotik",
+      "LocalStock": 620,
+      "Unit": "Tablet",
+      "BatchNo": "AMX-2510B",
+      "ExpiredDate": "2027-04-12"
+    },
+    {
+      "Code": "KFA-93004",
+      "Name": "Omeprazole 20mg Kapsul",
+      "Category": "Gastrointestinal",
+      "LocalStock": 410,
+      "Unit": "Kapsul",
+      "BatchNo": "OMP-2512A",
+      "ExpiredDate": "2028-02-10"
+    },
+    {
+      "Code": "KFA-93005",
+      "Name": "Infus RL 500ml",
+      "Category": "Cairan Infus",
+      "LocalStock": 180,
+      "Unit": "Botol",
+      "BatchNo": "IRL-2512X",
+      "ExpiredDate": "2026-12-25"
+    }
+  ],
+  "StockOpnames": [],
+  "SyncOutbox": []
+}
